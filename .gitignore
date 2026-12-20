@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.so
+*.so.*
+*.dylib
+.venv/
+.env
+.DS_Store
+logs/
+policies/
+results/
+figures/
+*.docx
+*.pdf
+*.zip
