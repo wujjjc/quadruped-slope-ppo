@@ -1,0 +1,17 @@
+{
+  "seeds": [17, 29, 43],
+  "variants": {
+    "B": {"mirror": false, "integral": false, "slew": 0.035},
+    "M": {"mirror": true, "integral": false, "slew": 0.035},
+    "I": {"mirror": false, "integral": true, "slew": 0.035},
+    "MI": {"mirror": true, "integral": true, "slew": 0.035},
+    "MI0": {"mirror": true, "integral": true, "slew": 0.0}
+  },
+  "sim": {"dt":0.02,"substeps":5,"support":8,"horizon":200,"mass":12.0,"height":0.31,"half_length":0.205,"half_width":0.14,"limb":0.235,"swing":0.065,"gravity":9.81,
+  "inertia":[0.17,0.33,0.42],"servo":[35,48,1120,165,60,7,90,12,22,5],"placement":0.022,"integral_gain":70.0,"leak":0.993,"i_max":0.26,"force_scale":[16.0,10.0,14.0],"normal_max":130.0,
+  "tilt_limit":0.65,"yaw_limit":0.95,"z_min":0.20,"z_max":0.42},
+  "reward":{"speed":1.5,"width":0.15,"side":0.5,"tilt":2.5,"height":12,"omega":0.013,"action":0.025,"fail":-1.0},
+  "dr":{"mass":[10.8,13.2],"mu":[0.45,0.95],"gain":[0.88,1.12],"drag":[3,9],"slope_deg":4.0,"push_N":55,"push_steps":6,"cmd_min":0.25,"low_cap":0.55,"high_cap":1.4,"expand_until":0.40},
+  "ppo":{"n_envs":96,"iterations":100,"epochs":3,"minibatch":960,"gamma":0.985,"lambda":0.93,"clip":0.2,"lr":0.00085,"lr_end":0.00013,"std":0.40,"std_end":0.13,"grad_norm":0.8,"val_seed":812,"val_stride":5,"val_n":24,"hidden":48,"vf_coef":0.5},
+  "test":{"scenes":["flat","grade","push","step"],"episodes":16,"seed":9100,"warmup":25,"command":[0.75,1.2],"grade_deg":[5.0,7.0],"shock_N":[65.0,90.0],"event":90,"step_cmd":[0.35,1.3],"tol":0.12,"window":10}
+}
